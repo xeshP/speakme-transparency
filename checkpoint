@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "head": "ec2c2b3c1dd557fea96cdcb6fd2ef8d62805570423de466b2792d642101bb552",
+  "issued_unix": 1797193409,
+  "sigs": [
+    "0 cd3d33b6474d7135aeedfcdb52286f58c4def5aff0670111876585b95932171fb7274bacef2fede1f7b0727b9b5b9aa90d5fd1640e62a9f35102ab2ddb89a90a"
+  ],
+  "witness_sigs": []
+}
